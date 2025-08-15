@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyTorch / Deep Learning - Keep checkpoints but exclude logs
+logs/
+*.log
+
+# Data directories (large datasets) - EXCLUDED FROM REPO
+datasets/
+datasets.zip
+output/
+results/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# TensorBoard
+runs/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Windows
+*.lnk
+
+# Note: datasets/ folder excluded due to large file sizes
+# Users should download datasets separately
+!checkpoint/
